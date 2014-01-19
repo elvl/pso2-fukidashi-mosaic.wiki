@@ -1,0 +1,1 @@
+Welcome to the pso2-fukidashi-mosaic wiki!
