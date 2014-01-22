@@ -38,6 +38,6 @@ avs ファイル内の以下の箇所を探し、`detect_wave_result` を `True`
 
 ### wave_reward_info_pos
 
-
+![「ウェーブの報酬を受け取りました」 の帯の中心](https://raw.github.com/elvl/pso2-fukidashi-mosaic/master/img/wave_reward_info_pos.png)
 
 
