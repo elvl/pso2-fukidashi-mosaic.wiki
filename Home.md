@@ -72,3 +72,4 @@ pso2-fukidasi-mosaic.avs をテキストエディタで開きます。もし、�
 
 設定を簡単にするために、初期状態では [wave 終了検出](https://github.com/elvl/pso2-fukidashi-mosaic/wiki/Wave-%E7%B5%82%E4%BA%86%E6%A4%9C%E5%87%BA) が有効になっていません。wave 終了検出を有効にすると、防衛のランキングに自動的にモザイクをかけることができます。
 
+なぜ avs ファイルが動画として読み込めるのか、Avisynth とは何なのか気になるという方のために Avisynth についての簡単な説明 もあります。
