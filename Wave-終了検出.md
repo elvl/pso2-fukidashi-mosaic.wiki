@@ -38,6 +38,16 @@ avs ファイル内の以下の箇所を探し、`detect_wave_result` を `True`
 
 ### wave_reward_info_pos
 
+「ウェーブの報酬を受け取りました」 の帯の中心の動画上端からの距離をピクセルで指定します。
+
 ![「ウェーブの報酬を受け取りました」 の帯の中心](https://raw.github.com/elvl/pso2-fukidashi-mosaic/master/img/wave_reward_info_pos.png)
 
+### wave_title_pos
 
+wave 終了時に 「WAVE 1 CLEAR」 とフラッシュするの文字の中心の動画上端からの距離をピクセルで指定します。
+
+![wave 終了時に 「WAVE 1 CLEAR」 とフラッシュするの文字の中心の動画上端からの距離](https://raw.github.com/elvl/pso2-fukidashi-mosaic/master/img/wave_title_pos.png)
+
+### wave_countdown_info_pos
+
+上記スクリーンショットを参考にして下さい。「ウェーブ - 開始まであと」 とある文字の左上の動画左端からの距離と動画上端からの距離をピクセルで指定します。
