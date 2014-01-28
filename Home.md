@@ -1,3 +1,5 @@
+![サンプル](https://raw.github.com/elvl/pso2-fukidashi-mosaic/master/img/sample.png)
+
 この Avisynth スクリプトは PSO2 の動画の吹き出しに自動でモザイクをかけます。他にも次のような機能があります。
 
 * 画像で指定した範囲内の文字っぽいところにモザイクをかける(パーティーメンバー名やチャットウィンドウなど)
