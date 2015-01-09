@@ -35,7 +35,7 @@ Avisynth とは何なのか気になるという方は [Avisynth についての
 
 ### masktools 2
 
-注意: masktools のバージョンが上がり、配布元とファイル名が変更されていました。バージョンアップする場合は、以前のファイルと入れ替えるようにして下さい。共存させた場合の動作は保証しません。以下は、現在のバージョンでの説明になります。
+注意: masktools 2 のダウンロード先を新しいものに変更しました。バージョンアップする場合は、以前のファイルと入れ替えるようにして下さい。共存させた場合の動作は保証しません。以下は、現在のバージョンでの説明になります。
 
 [masktools 2](https://github.com/tp7/masktools/) は Avisynth のプラグインです。[https://github.com/tp7/masktools/releases](https://github.com/tp7/masktools/releases) より適切なものをダウンロードして下さい。
 
