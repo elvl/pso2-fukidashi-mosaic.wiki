@@ -35,11 +35,15 @@ Avisynth とは何なのか気になるという方は [Avisynth についての
 
 ### masktools 2
 
-masktools 2 は Avisynth のプラグインです。 [http://manao4.free.fr/masktools-v2.0a48.zip](http://manao4.free.fr/masktools-v2.0a48.zip) がこれを書いている時点での最新です。
+注意: masktools のバージョンが上がり、配布元とファイル名が変更されていました。バージョンアップする場合は、以前のファイルと入れ替えるようにして下さい。共存させた場合の動作は保証しません。以下は、現在のバージョンでの説明になります。
 
-解凍して中にある mt_masktools-26.dll **だけ**を取り出し、Avisynth をインストールしたフォルダの中にある plugins フォルダの**直下**に入れて下さい。
+[masktools 2](https://github.com/tp7/masktools/) は Avisynth のプラグインです。[https://github.com/tp7/masktools/releases](https://github.com/tp7/masktools/releases) より適切なものをダウンロードして下さい。
 
-mt_masktools-25.dll は Avisynth 2.5 系用なので使いません。間違って入れると 2.5 系では使えない機能があるのでエラーになります。64bit 版の Avisynth をインストールしたなら x64 ってついてるやつですが動作確認はしていません。
+* 32bit 版の Avisynth をインストールしたなら masktools2-x86.zip
+* 64bit 版なら masktools2-x64.zip
+* masktools2-25-x86.zip は 2.5 系用なので使いません。
+
+解凍して中にある dll **だけ**を取り出し、Avisynth をインストールしたフォルダの中にある plugins フォルダの**直下**に入れて下さい。
 
 ## すぐに使うには
 
