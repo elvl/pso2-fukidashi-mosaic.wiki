@@ -6,7 +6,7 @@
 * その指定のための画像 (マスクといいます) を簡単に作る機能
 * 防衛で wave 終了を検出し、[自動でランキングを消す](https://github.com/elvl/pso2-fukidashi-mosaic/wiki/Wave-%E7%B5%82%E4%BA%86%E6%A4%9C%E5%87%BA)
 
-[サンプル動画](https://www.youtube.com/watch?v=lfPvgWfUFdY)
+[サンプル動画](https://www.youtube.com/watch?v=lfPvgWfUFdY) [割と最近の](https://www.youtube.com/watch?v=qkFh9i1RLoU)
 
 Avisynth とは何なのか気になるという方は [Avisynth についての簡単な説明](https://github.com/elvl/pso2-fukidashi-mosaic/wiki/Avisynth-%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%AE%E7%B0%A1%E5%8D%98%E3%81%AA%E8%AA%AC%E6%98%8E) をお読み下さい。
 
